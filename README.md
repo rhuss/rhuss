@@ -29,13 +29,13 @@ Distinguished Engineer at [Red Hat](https://www.redhat.com), chili head, co-auth
 - 🖋️ **[cc-prose](https://github.com/rhuss/cc-prose)** ⭐ 3<br>
   Writing skills for Claude Code, Codex and OpenCode that produce text in a consistent voice and avoid typical AI writing patterns. Ships eight voice profile templates, extracts new profiles from existing writing samples, and applies a 24-pattern humanizer while writing instead of afterwards.
 - 🎤 **[cc-cfp](https://github.com/rhuss/cc-cfp)** ⭐ 0<br>
-  Claude Code plugin that drafts conference talk proposals and speaker bios from reusable conference profiles, starting with a KubeCon + CloudNativeCon profile. A simulated program committee scores each draft, a pre-flight check applies the conference's rules, and a paste view lists every form field with its character count. Nothing is ever submitted for you, and its [user guide](https://ro14nd.de/cc-cfp/) was written with cc-guide.
+  Claude Code plugin that drafts conference talk proposals and speaker bios from reusable conference profiles, starting with a KubeCon + CloudNativeCon profile. A simulated program committee scores each draft, a pre-flight check applies the conference's rules, and a paste view lists every form field with its character count.
 
 ## Community
 
 - **[Knative](https://github.com/knative/serving)** · _alumni maintainer_ · ⭐ 6.1k<br>
   Kubernetes-based, scale-to-zero, request-driven compute
-- **[Jolokia](https://github.com/jolokia/jolokia)** · _creator_ · ⭐ 851<br>
+- **[Jolokia](https://github.com/jolokia/jolokia)** · _creator_ · ⭐ 850<br>
   JMX on Capsaicin: an HTTP/JSON bridge for JMX
 - **[docker-maven-plugin](https://github.com/fabric8io/docker-maven-plugin)** · _creator_ · ⭐ 1.9k<br>
   Maven plugin for building and running Docker images

@@ -34,12 +34,12 @@
     },
     "ai-openshell/openshell": {
       "full_name": "ai-openshell/openshell",
-      "stars": "22.6k",
+      "stars": "22.7k",
       "url": "https://github.com/ai-openshell/openshell"
     },
     "eclipse-jkube/jkube": {
       "full_name": "eclipse-jkube/jkube",
-      "stars": "857",
+      "stars": "856",
       "url": "https://github.com/eclipse-jkube/jkube"
     },
     "fabric8io/docker-maven-plugin": {
@@ -164,7 +164,7 @@
     },
     "tals/corgi": {
       "full_name": "tals/corgi",
-      "stars": "217",
+      "stars": "220",
       "url": "https://github.com/tals/corgi"
     }
   },

@@ -49,7 +49,7 @@
     },
     "jolokia/jolokia": {
       "full_name": "jolokia/jolokia",
-      "stars": "850",
+      "stars": "852",
       "url": "https://github.com/jolokia/jolokia"
     },
     "knative/serving": {
@@ -119,7 +119,7 @@
     },
     "rhuss/cc-spex": {
       "full_name": "rhuss/cc-spex",
-      "stars": "124",
+      "stars": "123",
       "url": "https://github.com/rhuss/cc-spex"
     },
     "rhuss/cc-threat-model-assessment": {
